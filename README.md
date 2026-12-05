@@ -2,7 +2,11 @@
 
 Este diretório consolida a versão final, auditada e reproduzível dos códigos e artefatos experimentais desenvolvidos no Trabalho de Graduação III.
 
-A estrutura está rigorosamente particionada em **7 etapas metodológicas**, com espelhamento direto entre scripts de execução (`FINAL_TGIII/SCRIPTS/`) e resultados obtidos (`FINAL_TGIII/RESULTADOS/`).
+A estrutura está rigorosamente particionada em **7 etapas metodológicas**, com espelhamento direto entre scripts de execução (`SCRIPTS/`) e resultados obtidos (`RESULTADOS/`).
+
+O repositório contém apenas a pasta script, sendo necessário baixá-la e colocar em uma pasta contendo a estrutura mostrada abaixo. Os dados de entrada (LJSpeech e Wavefake) deverão ser baixados pelos links:
+    LJSpeech: https://keithito.com/LJ-Speech-Dataset/
+    Wavefake: https://zenodo.org/records/4904579
 
 ---
 
